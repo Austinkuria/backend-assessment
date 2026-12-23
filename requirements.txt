@@ -10,6 +10,6 @@ python-dotenv==1.2.4
 PyYAML==6.0.3
 referencing==0.37.0
 rpds-py==2026.9.1
-sqlparse==0.6.0
+sqlparse==0.6.1
 tzdata==2026.6
 uritemplate==4.2.0
